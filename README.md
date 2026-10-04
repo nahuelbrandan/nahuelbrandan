@@ -1,6 +1,6 @@
 <p><img src="./resources/banner.webp" alt="Try again. Fail again. Fail better. Python backend developer"></p>
 
-<a href="https://nahuelbrandan.com"><img src="./resources/logo.png" align="right" width="150" alt="NB"></a>
+<a href="https://nahuelbrandan.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./resources/logo-dark.png"><img src="./resources/logo-light.png" align="right" width="150" alt="Nahuel Brandán"></picture></a>
 
 # Nahuel Brandán
 

@@ -38,9 +38,9 @@ Resolutive. Fortunate. Never stopping learning.
 <br>
 <!-- posts:start -->
 <ul>
+<li>2026-10-27 &nbsp;<a href="https://nahuelbrandan.com/blog/2026/10/27/ni-siquiera-yo/">Ni siquiera yo</a></li>
 <li>2026-06-27 &nbsp;<a href="https://nahuelbrandan.com/article/2026/06/27/errores-comunes-de-comunicacion-en-el-trabajo/">Errores comunes de comunicación escrita en el trabajo</a></li>
 <li>2026-06-15 &nbsp;<a href="https://nahuelbrandan.com/article/2026/06/15/deberia-buscar-la-comodidad-de-un-trabajo-seguro/">¿Debería buscar la comodidad de un trabajo seguro?</a></li>
-<li>2026-05-31 &nbsp;<a href="https://nahuelbrandan.com/article/2026/05/31/caracteristicas-de-un-desarrollador-de-software-senior/">Características de un desarrollador senior</a></li>
 </ul>
 <!-- posts:end -->
 </details>

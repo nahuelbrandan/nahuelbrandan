@@ -24,7 +24,20 @@ Resolutive. Fortunate. Never stopping learning.
 <details>
 <summary><strong>Skills</strong></summary>
 <br>
-<p><img src="https://skillicons.dev/icons?i=python,django,fastapi,c,mysql,postgresql,mongodb,elasticsearch,redis,git,linux,docker&perline=12" alt="Python, Django, FastAPI, C, MySQL, PostgreSQL, MongoDB, Elasticsearch, Redis, Git, Linux, Docker"></p>
+<p>
+<img src="https://skillicons.dev/icons?i=python" width="48" alt="Python" title="Python">
+<img src="https://skillicons.dev/icons?i=django" width="48" alt="Django" title="Django">
+<img src="https://skillicons.dev/icons?i=fastapi" width="48" alt="FastAPI" title="FastAPI">
+<img src="https://skillicons.dev/icons?i=c" width="48" alt="C" title="C">
+<img src="https://skillicons.dev/icons?i=mysql" width="48" alt="MySQL" title="MySQL">
+<img src="https://skillicons.dev/icons?i=postgresql" width="48" alt="PostgreSQL" title="PostgreSQL">
+<img src="https://skillicons.dev/icons?i=mongodb" width="48" alt="MongoDB" title="MongoDB">
+<img src="https://skillicons.dev/icons?i=elasticsearch" width="48" alt="Elasticsearch" title="Elasticsearch">
+<img src="https://skillicons.dev/icons?i=redis" width="48" alt="Redis" title="Redis">
+<img src="https://skillicons.dev/icons?i=git" width="48" alt="Git" title="Git">
+<img src="https://skillicons.dev/icons?i=linux" width="48" alt="Linux" title="Linux">
+<img src="https://skillicons.dev/icons?i=docker" width="48" alt="Docker" title="Docker">
+</p>
 </details>
 
 <details>

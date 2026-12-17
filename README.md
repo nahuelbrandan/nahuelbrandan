@@ -4,13 +4,13 @@
 
 # Nahuel Brandán
 
-<img src="./resources/typing.svg" alt="Backend Software Developer | Specialized in the Python ecosystem | Never stopping learning" height="34">
+<img src="./resources/typing.svg" alt="Backend Software Developer | Specialized in the Python ecosystem | Never stop learning" height="34">
 
 **Backend Software Developer.**<br>
 
 Specialized in the Python ecosystem, with more than 7 years of experience.<br>
 
-Resolutive. Fortunate. Never stopping learning.
+Resourceful. Fortunate. Never stop learning.
 
 > Give me a problem to deal with, I'll take care of solving it.
 

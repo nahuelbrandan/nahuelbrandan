@@ -9,7 +9,7 @@ This is Nahuel Brandan's GitHub profile repository. The `README.md` renders as t
 ## Structure
 
 - `README.md` — the GitHub profile page (rendered by GitHub)
-- `resources/` — images for the README (banner, typing animation, and dark/light variants of the logo, GitHub mark, and website icon). `resources/banner_old.png` and `resources/banner_old2.png` are not used by the README; don't delete them unless asked
+- `resources/` — images for the README (banner, typing animation, and dark/light variants of the logo, LinkedIn icon, GitHub mark, and website icon). `resources/banner_old.png` and `resources/banner_old2.png` are not used by the README; don't delete them unless asked
 - `scripts/update_posts.py` — refreshes the list of blog posts in the README
 - `.github/workflows/update-posts.yml` — runs that script on a schedule
 
@@ -25,6 +25,8 @@ The block between `<!-- posts:start -->` and `<!-- posts:end -->` in `README.md`
 python3 scripts/update_posts.py
 ```
 
+- Tests of `render()` (no internet needed): `python3 -m unittest discover -s scripts`
+
 ## Typing animation
 
 The animation is a local file, `resources/typing.svg`. To change a phrase:
@@ -35,5 +37,5 @@ The animation is a local file, `resources/typing.svg`. To change a phrase:
 
 ## Key details about the README
 
-- The logo, GitHub mark, and website icon switch between dark and light mode via `<picture>` + `<source media="(prefers-color-scheme: ...)">` — keep both variants when editing them.
+- The logo, LinkedIn icon, GitHub mark, and website icon switch between dark and light mode via `<picture>` + `<source media="(prefers-color-scheme: ...)">` — keep both variants when editing them.
 - Skills use one `skillicons.dev` icon per technology, each with `width="48"`, `alt`, and `title` (the tooltip).

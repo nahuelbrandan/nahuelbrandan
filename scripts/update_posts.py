@@ -5,6 +5,7 @@ Lee el feed Atom de nahuelbrandan.com y reemplaza el bloque entre los marcadores
 <!-- posts:start --> y <!-- posts:end -->. Solo usa la biblioteca estándar.
 Lo corre el workflow .github/workflows/update-posts.yml; también se puede correr a mano.
 """
+import html
 import re
 import sys
 import urllib.request
@@ -34,7 +35,11 @@ def fetch_posts():
 
 
 def render(posts):
-    items = "\n".join(f'<li>{d} &nbsp;<a href="{u}">{t}</a></li>' for d, t, u in posts)
+    # ElementTree devuelve el texto ya desescapado: hay que volver a escaparlo para el HTML.
+    items = "\n".join(
+        f'<li>{d} &nbsp;<a href="{html.escape(u, quote=True)}">{html.escape(t)}</a></li>'
+        for d, t, u in posts
+    )
     return f"{START}\n<ul>\n{items}\n</ul>\n{END}"
 
 

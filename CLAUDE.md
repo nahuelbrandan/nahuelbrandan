@@ -18,7 +18,7 @@ This is Nahuel Brandan's GitHub profile repository. The `README.md` renders as t
 The block between `<!-- posts:start -->` and `<!-- posts:end -->` in `README.md` is generated: `scripts/update_posts.py` overwrites it with the 3 latest posts from `https://nahuelbrandan.com/feed.xml`.
 
 - Don't edit that block by hand, and don't remove the markers: without them the script exits with an error.
-- The workflow runs every Monday at 12:00 UTC (or manually from the Actions tab) and, if the list changed, commits and pushes directly. Pull remote changes before pushing.
+- The workflow runs every day at 12:00 UTC (or manually from the Actions tab), runs the tests first and, if the list changed, commits and pushes directly. Pull remote changes before pushing.
 - To run it locally (needs internet, may modify `README.md`; standard library only, no virtualenv needed):
 
 ```bash

@@ -2,7 +2,7 @@ name: Actualizar posts del blog
 
 on:
   schedule:
-    - cron: "0 12 * * 1"   # lunes 12:00 UTC
+    - cron: "0 12 * * *"   # todos los días, 12:00 UTC
   workflow_dispatch:
 
 permissions:
@@ -16,6 +16,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Tests
+        run: python -m unittest discover -s scripts
       - run: python scripts/update_posts.py
       - name: Commit si cambió
         run: |
@@ -26,4 +28,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -am "Actualizar últimos posts del blog"
+          git pull --rebase
           git push

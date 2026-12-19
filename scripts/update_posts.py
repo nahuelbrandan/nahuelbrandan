@@ -21,16 +21,25 @@ START, END = "<!-- posts:start -->", "<!-- posts:end -->"
 
 def fetch_posts():
     with urllib.request.urlopen(FEED, timeout=30) as resp:
-        root = ET.fromstring(resp.read())
+        return parse(resp.read())
+
+
+def parse(xml):
+    """Los primeros COUNT posts del feed. Saltea las entradas sin link: saldrían como <a href="">."""
+    root = ET.fromstring(xml)
     posts = []
-    for entry in root.findall("a:entry", NS)[:COUNT]:
+    for entry in root.findall("a:entry", NS):
         title = entry.findtext("a:title", default="", namespaces=NS).strip()
         date = entry.findtext("a:published", default="", namespaces=NS)[:10]
         link = next(
             (l.get("href") for l in entry.findall("a:link", NS) if l.get("rel", "alternate") == "alternate"),
             "",
         )
+        if not link:
+            continue
         posts.append((date, title, link))
+        if len(posts) == COUNT:
+            break
     return posts
 
 

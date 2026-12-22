@@ -34,6 +34,7 @@ The animation is a local file, `resources/typing.svg`. To change a phrase:
 - Edit its `<text>` element, plus the SVG's `aria-label` and the image's `alt` in `README.md`.
 - If the length changes, update `values` and `keyTimes` in both the clip (`width`) and the cursor (`x`) animations. Each letter adds one step of 10.5. Within each animation, `values` and `keyTimes` must have the same number of items.
 - The font is embedded and may not include every letter. Check the result in a browser.
+- The default colors are for dark mode. The light mode colors are in the SVG's `@media (prefers-color-scheme: light)` rule, so there is no second file. Keep the contrast on white at 4.5:1 or more.
 
 ## Key details about the README
 
